@@ -50,4 +50,4 @@ Android 4.1 ( API Level 16 ) 以降
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
 ## その他、関連ドキュメント
-- [MoPub Android SDK](https://developers.mopub.com/docs/Android/)
+- [MoPub Android SDK](https://developers.mopub.com/docs/android/)
