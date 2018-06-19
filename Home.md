@@ -22,7 +22,7 @@ Android 4.1 ( API Level 16 ) 以降
 ## 事前準備
 
 ### STEP1: AMoAd SDKの導入
-- <a href="https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89">AMoAd SDK導入ガイド</a>
+- <a href="https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89">AMoAd SDK導入ガイド</a>
 
 ### STEP2: mopub-android-sdkの導入
 - <a href="https://github.com/mopub/mopub-android-sdk">mopub-android-sdk導入 参考</a>
