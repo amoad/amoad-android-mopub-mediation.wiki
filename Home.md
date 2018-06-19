@@ -26,11 +26,10 @@ Android 4.1 ( API Level 16 ) 以降
 
 ### STEP2: mopub-android-sdkの導入
 - <a href="https://github.com/mopub/mopub-android-sdk">mopub-android-sdk導入 参考</a>
-- Bridging Header の設定 (Swift) （ mopub-android-sdk導入後、 AMoAd SDK用に用意した Bridging Header に
-@import MoPub; を追加してください。　）
 
 ### STEP3: MoPubAdapterの導入
-- Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
+- app/src/source/java/いかに、com.mopub.mobileadsのpackageを作成し、
+Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ### STEP4: MoPub管理画面での各種設定
 - [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
