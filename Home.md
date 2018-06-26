@@ -37,7 +37,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 ## 実装ガイド
 
 ### 対応Adapter一覧
-| 広告種類        | 対応可否 |
+| 広告種類        | classファイル名 |
 | ------------- |:-------------:|
 | インライン広告      | AMoAdMoPubAdapterBanner.kt |
 | インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.kt |
