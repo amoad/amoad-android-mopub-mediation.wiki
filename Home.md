@@ -45,6 +45,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
 
 - 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。<br/>
+- AndroidManifestファイルにおいて、インターステイシャル広告のactivityに対して、android:configChanges="orientation|keyboardHidden|screenSize"を指定して使用してください。<br/>
 - 詳しくは下記のリンク先の、amoad-android-sdk概要・実装ガイドをご参考にしてください。
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
