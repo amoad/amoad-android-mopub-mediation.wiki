@@ -34,10 +34,10 @@ Networks > Custom networks > Custom networksからCustom SDK networkを選択し
 
 | 広告種類        | Custom Event Class | Custom Event Class Data |
 | ------------- |:-------------:| ------------- |
-| インライン広告      | AMoAdMoPubAdapterBanner | {"sid": "sidの値を入力してください"} |
-| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial | {"sid": "sidの値を入力してください"} |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio | {"sid": "sidの値を入力してください",　"file": "viewのファイル名を入力してください"} |
-| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio | {"sid": "sidの値を入力してください"} |
+| インライン広告      | com.mopub.mobileads.AMoAdMoPubAdapterBanner | {"sid": "sidの値を入力してください"} |
+| インターステイシャル広告 | com.mopub.mobileads.AMoAdMoPubAdapterInterstitial | {"sid": "sidの値を入力してください"} |
+| インフィード AfiO広告 | com.mopub.mobileads.AMoAdMoPubAdapterInfeedAfio | {"sid": "sidの値を入力してください",　"file": "viewのファイル名を入力してください"} |
+| インタースティシャル AfiO広告 | com.mopub.mobileads.AMoAdMoPubAdapterInterstitialAfio | {"sid": "sidの値を入力してください"} |
 
 ## Segmentの設定
 
