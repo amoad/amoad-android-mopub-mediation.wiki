@@ -52,14 +52,28 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
 #### インターステイシャル広告の利用について
-- AndroidManifest.xmlの、インターステイシャル広告用のactivityに対して、
-android:configChanges="orientation|keyboardHidden|screenSize"
-を指定して使用してください。
+- アプリの画面向きを固定せず、rotate可能な実装の場合、AndroidManifest.xml内のインターステイシャル広告用のactivityに対して、configChangesを追加してください。
+- サンプルXML
+```
+<activity android:name=".InterstitialActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+```
 
-- また、該当するactivityにおいて、onConfigurationChangedをoverrideし、InterstitialAd.onConfigurationChanged(newConfig)を割り当てて使用してください。
+- また、該当するインターステイシャル広告用のActivityに、override onConfigurationChangedを実装してください。
+- サンプルkt
+```
+override fun onConfigurationChanged(newConfig: Configuration) {
+    super.onConfigurationChanged(newConfig)
+    InterstitialAd.onConfigurationChanged(newConfig)
+}
+```
 
-#### インフィード AfiO広告の利用について
-- 自動更新に対応していないため、MoPubViewのautorefreshEnabledプロパティにfalseを指定してください。
+#### インフィードAfiO広告の利用について
+- 自動更新に対応していないため、インフィードAfiO広告用のActivity内のMoPubViewインスタンスに対し、下記プロパティを割り当ててください。
+- サンプルkt
+```
+moPubView?.autorefreshEnabled = false
+```
 
 ## その他、関連ドキュメント
 - [MoPub Android SDK](https://developers.mopub.com/docs/android/)
