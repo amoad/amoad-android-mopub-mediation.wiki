@@ -44,9 +44,11 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.kt |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
 
-- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。<br/>
+- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+
 - インターステイシャル広告の利用については、AndroidManifest.xmlにおいて、インターステイシャル広告のactivityに対して、android:configChanges="orientation|keyboardHidden|screenSize"を指定して使用してください。<br/>
-また、該当するActivityにおいて、onConfigurationChangedをoverrideし、InterstitialAd.onConfigurationChanged(newConfig)を割り当てて使用してください。<br/>
+また、該当するActivityにおいて、onConfigurationChangedをoverrideし、InterstitialAd.onConfigurationChanged(newConfig)を割り当てて使用してください。
+
 - インフィード AfiO広告は、自動更新に対応していないため、MoPubViewのautorefreshEnabledプロパティにfalseを指定してください。
 
 - 詳しくは下記のリンク先の、amoad-android-sdk概要・実装ガイドをご参考にしてください。
