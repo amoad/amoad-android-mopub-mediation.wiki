@@ -58,8 +58,8 @@ android:configChanges="orientation|keyboardHidden|screenSize"
 
 - また、該当するactivityにおいて、onConfigurationChangedをoverrideし、InterstitialAd.onConfigurationChanged(newConfig)を割り当てて使用してください。
 
-- インフィード AfiO広告の利用について
-#### 自動更新に対応していないため、MoPubViewのautorefreshEnabledプロパティにfalseを指定してください。
+#### インフィード AfiO広告の利用について
+- 自動更新に対応していないため、MoPubViewのautorefreshEnabledプロパティにfalseを指定してください。
 
 ## その他、関連ドキュメント
 - [MoPub Android SDK](https://developers.mopub.com/docs/android/)
