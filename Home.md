@@ -37,12 +37,6 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 ## 実装ガイド
 
 ### Adapterファイル一覧
-| 広告種類        | Classファイル名 |
-| ------------- |:-------------:|
-| インライン広告      | AMoAdMoPubAdapterBanner.kt |
-| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.kt |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.kt |
-| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
 
 - 実装については、AMoAdMoPubDemoを参考にしてください。
 
@@ -50,6 +44,13 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 - 詳しくは下記のリンク先の、amoad-android-sdk概要・実装ガイドをご参考にしてください。
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
+
+| 広告種類        | Classファイル名 |
+| ------------- |:-------------:|
+| インライン広告      | AMoAdMoPubAdapterBanner.kt |
+| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.kt |
+| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.kt |
+| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
 
 #### インターステイシャル広告の利用について
 - アプリの画面向きを固定せず、rotate可能な実装の場合、AndroidManifest.xml内のインターステイシャル広告用のactivityに対して、configChangesを追加してください。
