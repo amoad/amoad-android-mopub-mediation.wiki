@@ -22,10 +22,10 @@ Android 4.1 ( API Level 16 ) 以降
 ## 事前準備
 
 ### STEP1: AMoAd SDKの導入
-- <a href="https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89">AMoAd SDK導入ガイド</a>
+- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
 
 ### STEP2: mopub-android-sdkの導入
-- <a href="https://github.com/mopub/mopub-android-sdk">mopub-android-sdk導入 参考</a>
+- [mopub-android-sdk導入 参考](https://github.com/mopub/mopub-android-sdk)
 
 ### STEP3: AMoAdMoPubAdapterの導入
 - app/src/source/java/以下に、com.mopub.mobileadsのpackageを作成し、
@@ -37,7 +37,6 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 ## 実装ガイド
 
 ### Adapterファイル一覧
-
 | 広告種類        | Classファイル名 |
 | ------------- |:-------------:|
 | インライン広告      | AMoAdMoPubAdapterBanner.kt |
