@@ -27,8 +27,8 @@ Android 4.1 ( API Level 16 ) 以降
 ### STEP2: mopub-android-sdkの導入
 - <a href="https://github.com/mopub/mopub-android-sdk">mopub-android-sdk導入 参考</a>
 
-### STEP3: MoPubAdapterの導入
-- app/src/source/java/いかに、com.mopub.mobileadsのpackageを作成し、
+### STEP3: AMoAdMoPubAdapterの導入
+- app/src/source/java/以下に、com.mopub.mobileadsのpackageを作成し、
 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ### STEP4: MoPub管理画面での各種設定
