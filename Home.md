@@ -53,6 +53,20 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
 
 #### インターステイシャル広告の利用について
+- インターステイシャルActivityに下記プロパティを追加してください。
+- サンプルkt 
+```
+companion object {
+    var sid: String? = null
+}
+```
+- AMoAdMoPubAdapterInterstitial.kt内の下記のコードを、任意のインターステイシャルActivity名.sidへ変更してください。
+- AMoAdMoPubAdapterInterstitial.kt(line:53)
+```
+_interstitialData?.sid.let {
+　　　　InterstitialActivity.sid = it
+}
+```
 - アプリの画面向きを固定せず、rotate可能な実装の場合、AndroidManifest.xml内のインターステイシャル広告用のactivityに対して、configChangesを追加してください。
 - サンプルXML
 ```
