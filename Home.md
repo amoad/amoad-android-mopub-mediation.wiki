@@ -61,42 +61,39 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.kt |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.kt |
 
-#### インターステイシャル広告の利用について
-- インターステイシャルActivityに下記プロパティを追加してください。
-- サンプルkt 
+### 初期設定
+
+- 下記のコードを参考に初期化処理を記述してください。
+
 ```
-companion object {
-    var sid: String? = null
-}
-```
-- AMoAdMoPubAdapterInterstitial.kt内の下記のコードを、任意のインターステイシャルActivity名.sidへ変更してください。
-- AMoAdMoPubAdapterInterstitial.kt(line:53)
-```
-_interstitialData?.sid.let {
-　　　　InterstitialActivity.sid = it
-}
-```
-- アプリの画面向きを固定せず、rotate可能な実装の場合、AndroidManifest.xml内のインターステイシャル広告用のactivityに対して、configChangesを追加してください。
-- サンプルXML
-```
-<activity android:name=".InterstitialActivity"
-            android:configChanges="orientation|keyboardHidden|screenSize" />
+[例 kotlin, MainActivity]
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+        val sdkConfiguration = SdkConfiguration.Builder("adUnitIdを指定してください")
+//                .withMediationSettings("MEDIATION_SETTINGS")
+//                .withNetworksToInit("NETWORKS")
+                .build()
+        MoPub.initializeSdk(this, sdkConfiguration, initSdkListener())
+    }
+
+    private fun initSdkListener(): SdkInitializationListener {
+        return SdkInitializationListener {
+            // MoPub SDK initialized.
+            Log.d("debug","SDK initialization complete")
+        }
+    }
 ```
 
-- また、該当するインターステイシャル広告用のActivityに、override onConfigurationChangedを実装してください。
-- サンプルkt
-```
-override fun onConfigurationChanged(newConfig: Configuration) {
-    super.onConfigurationChanged(newConfig)
-    InterstitialAd.onConfigurationChanged(newConfig)
-}
-```
+- adUnitIDの指定
 
-#### インフィードAfiO広告の利用について
-- 自動更新に対応していないため、インフィードAfiO広告用のActivity内のMoPubViewインスタンスに対し、下記プロパティを割り当ててください。
-- サンプルkt
+adUnitIDには、MoPub管理画面で登録した広告ユニットIDを指定してください。
 ```
-moPubView?.autorefreshEnabled = false
+[kotlin]
+
+var adUnitID = "管理画面から取得したAdUnitIDを指定してください"
+bannerView.adUnitId = adUnitID
 ```
 
 ## その他、関連ドキュメント
