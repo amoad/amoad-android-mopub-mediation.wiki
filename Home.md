@@ -99,21 +99,11 @@ AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となってお
     }
 ```
 
-- adUnitIDの指定
-
-adUnitIDには、MoPub管理画面で登録した広告ユニットIDを指定してください。
-```
-[kotlin]
-
-var adUnitID = "管理画面から取得したAdUnitIDを指定してください"
-var bannerView = MoPubView(this)
-bannerView.adUnitId = adUnitID
-```
-
 ### バナー広告に関して
 
 #### ローテーションについて
-- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。  
+
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。
 MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。
 
 ### インターステイシャル広告に関して
