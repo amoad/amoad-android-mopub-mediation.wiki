@@ -77,7 +77,7 @@ AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となってお
 
 詳しくは、下記リンク先の、MoPub Android SDK チュートリアル内ページ、 Getting Started、 MoPub SDK Initializationページを参考にしてください。  
 
-- [MoPub Android SDK](https://developers.mopub.com/docs/android/)
+[MoPub Android SDK](https://developers.mopub.com/docs/android/)  
 
 - 初期化に関して、下記のコードを参考に初期化処理を記述してください。
 
