@@ -63,7 +63,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 ### 初期設定
 
-- 下記のコードを参考に初期化処理を記述してください。
+下記のコードを参考に初期化処理を記述してください。
 
 ```
 [例 kotlin, MainActivity]
@@ -90,6 +90,7 @@ adUnitIDには、MoPub管理画面で登録した広告ユニットIDを指定�
 [kotlin]
 
 var adUnitID = "管理画面から取得したAdUnitIDを指定してください"
+var bannerView = MoPubView(this)
 bannerView.adUnitId = adUnitID
 ```
 
@@ -97,6 +98,38 @@ bannerView.adUnitId = adUnitID
 
 #### ローテーションについて
 - AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。（MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。）
+
+### インターステイシャル広告に関して
+
+- 画面回転に対応しているアプリの場合、InterstitialActivity > onDestroy() に下記のコードを追加してください。
+
+```
+[kotlin]
+
+override fun onDestroy() {
+    AMoAdMoPubAdapterInterstitial.readSid()?.let {
+        AMoAdMoPubAdapterInterstitial.closeInterstitial(it)
+    }
+    super.onDestroy()
+}
+```
+
+### インフィードAfio広告に関して
+
+- AdView、CustomEventBannerを利用した、バナー広告としての配信となります。
+- AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
+- Activityで生成した view Objectを AMoAdMoPubAdapterInfeedAfio Classに渡す仕様となっています。
+
+```
+[例 InfeedAfioActivity, kotlin]
+
+// xibからviewを生成
+val view = LayoutInflater.from(this).inflate(R.layout.item_afio, LinearLayout(this) as ViewGroup)
+// mapのkeyには AMoAdMoPubAdapterInfeedAfio.extrasKeyを指定してください。
+val extras = mapOf(AMoAdMoPubAdapterInfeedAfio.extrasKey to view)
+infeedAfio.localExtras = extras
+infeedAfio.loadAd()
+```
 
 ## その他、関連ドキュメント
 - [MoPub Android SDK](https://developers.mopub.com/docs/android/)
