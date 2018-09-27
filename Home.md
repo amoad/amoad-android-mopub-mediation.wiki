@@ -50,7 +50,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 作成した広告枠をload -> CustomEventClass がcallされる。  
 AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となっております。  
 
-- 実装に関しましては、下記リンク先の、MoPub Android SDK のチュートリアル、amoad-android-sdk概要・実装ガイドをご参考にしてください。
+- 実装に関しましては、下記リンク先の、MoPub Android SDK チュートリアル、amoad-android-sdk概要・実装ガイドをご参考にしてください。
 
 - [MoPub Android SDK](https://developers.mopub.com/docs/android/)
 
@@ -73,7 +73,13 @@ AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となってお
 
 ### 初期設定
 
-下記のコードを参考に初期化処理を記述してください。
+- AndroidManifest.xml　において、必要な uses-permission、 activity を追加してください。
+
+詳しくは、下記リンク先の、MoPub Android SDK チュートリアル内ページ、 Getting Started、 MoPub SDK Initializationページを参考にしてください。  
+
+- [MoPub Android SDK](https://developers.mopub.com/docs/android/)
+
+- 初期化に関して、下記のコードを参考に初期化処理を記述してください。
 
 ```
 [例 kotlin, MainActivity]
