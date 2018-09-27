@@ -93,5 +93,10 @@ var adUnitID = "管理画面から取得したAdUnitIDを指定してくださ�
 bannerView.adUnitId = adUnitID
 ```
 
+### バナー広告に関して
+
+#### ローテーションについて
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。（MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。）
+
 ## その他、関連ドキュメント
 - [MoPub Android SDK](https://developers.mopub.com/docs/android/)
