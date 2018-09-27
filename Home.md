@@ -117,7 +117,7 @@ override fun onDestroy() {
 
 ### インフィードAfio広告に関して
 
-- AdView、CustomEventBannerを利用した、バナー広告としての配信となります。
+- MoPubView、CustomEventBannerを利用した、バナー広告としての配信となります。
 - AdMob管理画面 > 広告ユニット > 詳細設定 > 自動更新で設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
 - Activityで生成した view Objectを AMoAdMoPubAdapterInfeedAfio Classに渡す仕様となっています。
 
