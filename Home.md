@@ -44,14 +44,23 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 ## 実装ガイド
 
-- 実装については、amoad-android-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
+- メディエーションの基本仕様として、
+
+各Activityにおいて MoPub Android SDK を利用して広告枠を作成する。  
+作成した広告枠をload -> CustomEventClass がcallされる。  
+AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となっております。  
+
+- 実装に関しましては、下記リンク先の、MoPub Android SDK のチュートリアル、amoad-android-sdk概要・実装ガイドをご参考にしてください。
+
+- [MoPub Android SDK](https://developers.mopub.com/docs/android/)
+
+- [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
+
+- また、amoad-android-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
 
 - Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
 
 - AMoAd広告に対する各Propertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
-
-- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
-- [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
 ### Adapterファイル一覧
 
