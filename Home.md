@@ -71,10 +71,7 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-        val sdkConfiguration = SdkConfiguration.Builder("adUnitIdを指定してください")
-//                .withMediationSettings("MEDIATION_SETTINGS")
-//                .withNetworksToInit("NETWORKS")
-                .build()
+        val sdkConfiguration = SdkConfiguration.Builder("adUnitIdを指定してください").build()
         MoPub.initializeSdk(this, sdkConfiguration, initSdkListener())
     }
 
