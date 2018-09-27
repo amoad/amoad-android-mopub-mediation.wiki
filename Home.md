@@ -22,12 +22,19 @@ Android 4.1 ( API Level 16 ) 以降
 ## 事前準備
 
 ### STEP1: AMoAd SDKの導入
+
+- 詳しくは下記のリンク先の、amoad-android-sdk 導入ガイドをご参考にしてください。
+
 - [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
 
 ### STEP2: mopub-android-sdkの導入
+
+- 詳しくは下記のリンク先の、mopub-android-sdk > README.md をご参考にしてください。
+
 - [mopub-android-sdk導入 参考](https://github.com/mopub/mopub-android-sdk)
 
 ### STEP3: AMoAdMoPubAdapterの導入
+
 - app/src/source/java/以下に、com.mopub.mobileadsのpackageを作成し、
 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
@@ -36,11 +43,13 @@ Modules フォルダ以下のファイルをすべてドラッグ＆ドロップ
 
 ## 実装ガイド
 
-- 実装については、AMoAdMoPubDemoを参考にしてください。
+- 実装については、amoad-android-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
 
-- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
 
-- 詳しくは下記のリンク先の、amoad-android-sdk概要・実装ガイドをご参考にしてください。
+- AMoAd広告に対する各Propertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+
+- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
 - [AMoAd SDK for Android Wiki](https://github.com/amoad/amoad-android-sdk/wiki)
 
 ### Adapterファイル一覧
