@@ -18,6 +18,7 @@ Android 4.1 ( API Level 16 ) 以降
 | インフィード AfiO広告 | ○ |
 | インタースティシャル AfiO広告 | ○ |
 | WebView広告 | |
+| Playable広告 | |
 
 ## 事前準備
 
