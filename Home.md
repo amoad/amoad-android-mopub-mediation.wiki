@@ -24,23 +24,20 @@ Android 4.1 ( API Level 16 ) 以降
 
 ### STEP1: AMoAd SDKの導入
 
-- 詳しくは下記のリンク先の、amoad-android-sdk 導入ガイドをご参考にしてください。
+- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89) を参考に amoad-android-sdk を導入してください。
 
-- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
+### STEP2: MoPub Android SDKの導入
 
-### STEP2: mopub-android-sdkの導入
-
-- 詳しくは下記のリンク先の、mopub-android-sdk > README.md をご参考にしてください。
-
-- [mopub-android-sdk導入 参考](https://github.com/mopub/mopub-android-sdk)
+- [MoPub Android SDK > Getting Started](https://developers.mopub.com/docs/android/getting-started/) を参考に MoPub Android SDK を導入してください。
 
 ### STEP3: AMoAdMoPubAdapterの導入
 
 - app/src/source/java/以下に、com.mopub.mobileadsのpackageを作成し、
-Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
+Modules フォルダ以下のファイルをすべてドラッグ＆ドロップしてください。
 
 ### STEP4: MoPub管理画面での各種設定
-- [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
+
+- 詳しくは [MoPub管理画面ガイド]( MoPub-管理画面ガイド ) を参考にしてください。
 
 ## 実装ガイド
 
