@@ -13,6 +13,7 @@
 - ad unit作成時に、各広告に対応したFormatを選択してください。
 
 ### ad unit Format対応一覧
+
 | 広告種類        | 選択するFormat |
 | ------------- |:-------------:|
 | インライン広告      | Banner320x50 |
@@ -22,6 +23,7 @@
 
 - ad unit作成後、表示されるAd unit IDを控えてください。  
 （メディエーション実装時に、adUnitIdとして利用します。）  
+- ネイティブ広告はAPIによる接続となるため、弊社サポート窓口までお問い合わせください。
 
 ### Segmentの設定
 
@@ -31,23 +33,14 @@
 
 ## STEP3 Networksの登録
 
-- Networks > New networks > Custom SDK networkを選択し、ネットワークを追加してください。
+- Networks > New networks > Custom Javascript networkを選択し、ネットワークを追加してください。
 
 - また、追加後にネットワークのEnabledがONになっているか確認してください。
 
 ### App & ad unit setup
 
-- Networks > 作成したNetworkを選択　> Manage Network > App & ad unit setupにおいて、  
-Custom Event Class ・ Custom Event Class Dataの登録を行ってください。
+- Networks > 作成したNetworkを選択　> Manage Network > App & ad unit setupにおいて、AMoAd管理画面から取得したアドタグを入力してください。
 
-- Custom Event Class に Package名.CustomEventClass名を指定してください。
-- Custom Event Class Dataにはjsonフォーマットでデータを登録してください。
-
-| 広告種類        | Custom Event Class | Custom Event Class Data |
-| ------------- |:-------------:| ------------- |
-| インライン広告      | Package名.AMoAdMoPubAdapterBanner | {"sid": "AMoAd広告枠sidを入力してください"} |
-| インターステイシャル広告 | Package名.AMoAdMoPubAdapterInterstitial | {"sid": "AMoAd広告枠sidを入力してください"} |
-| インフィード AfiO広告 | Package名.AMoAdMoPubAdapterInfeedAfio | {"sid": "AMoAd広告枠sidを入力してください"} |
-| インタースティシャル AfiO広告 | Package名.AMoAdMoPubAdapterInterstitialAfio | {"sid": "AMoAd広告枠sidを入力してください"} |
+- 入力したタグのうち `data-sid=` をもつブロックタグに `data-idfa="%eudid!"` を追記してください
 
 - その他、詳しくは [MoPub Android SDK](https://developers.mopub.com/docs/android/) を参考にしてください。
